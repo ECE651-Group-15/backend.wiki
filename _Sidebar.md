@@ -1,0 +1,12 @@
+- [Home](https://github.com/ECE651-Group-15/backend/wiki)
+- Meetings
+  - [Stand Up Meetings](https://github.com/ECE651-Group-15/backend/wiki/Meeting-Notes)
+- Guidelines
+  - [Gitflow Workflow]()
+- Design and Architecture
+   - [Backend Architecture]()
+- Development
+   - [Backend Local Development Setup]()
+- Testing 
+   - [Test Plan]()
+   - [Backend Testing]()
