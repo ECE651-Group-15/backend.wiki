@@ -2,7 +2,7 @@
 - Meetings
   - [Stand Up Meetings](https://github.com/ECE651-Group-15/backend/wiki/Meeting-Notes)
 - Guidelines
-  - [Gitflow Workflow]()
+  - [Gitflow Workflow](https://github.com/ECE651-Group-15/backend/wiki/git-work-flow)
 - Design and Architecture
    - [Backend Architecture]()
 - Development
