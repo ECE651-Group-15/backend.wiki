@@ -4,7 +4,7 @@
 - Guidelines
   - [Gitflow Workflow](https://github.com/ECE651-Group-15/backend/wiki/git-work-flow)
 - Design and Architecture
-   - [Backend Architecture]()
+   - [Backend Architecture](https://github.com/ECE651-Group-15/backend/wiki/Backend-Architecture)
 - Development
    - [Backend Local Development Setup]()
 - Testing 
