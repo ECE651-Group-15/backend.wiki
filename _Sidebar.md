@@ -6,7 +6,7 @@
 - Design and Architecture
    - [Backend Architecture](https://github.com/ECE651-Group-15/backend/wiki/Backend-Architecture)
 - Development
-   - [Backend Local Development Setup]()
+   - [Backend Local Development Setup](https://github.com/ECE651-Group-15/backend/wiki/Backend-Local-Development-Setup)
 - Testing 
    - [Test Plan]()
    - [Backend Testing]()
