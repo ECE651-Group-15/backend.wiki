@@ -4,7 +4,7 @@
 - Since we have CI/CD with github actions, every PR merged to `main` will trigger a deployment on ec2 server. 
 
 
-## Feature Development (Happy Path)
+### Feature Development (Happy Path)
 
 1. Checkout to the `main` branch locally
    - `git checkout main`
