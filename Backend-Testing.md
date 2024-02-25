@@ -7,3 +7,9 @@
    - References:
       - [Integration Test on Express RESTful APIs using Jest and Supertest](https://medium.com/@pojotorshemi/integration-test-on-express-restful-apis-using-jest-and-supertest-4cf5d1414ab0)
 --->
+
+- Integration Tests:
+  - IT for Listing resources
+  - IT for Customer Profile resources
+  - IT for Customer listing resources
+  - Also used mock DB for situation when we want to test the behaviour for empty DB, since production DB might never be empty.
