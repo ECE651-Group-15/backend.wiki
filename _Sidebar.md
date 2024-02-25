@@ -3,6 +3,7 @@
   - [Stand Up Meetings](https://github.com/ECE651-Group-15/backend/wiki/Meeting-Notes)
 - Guidelines
   - [Gitflow Workflow](https://github.com/ECE651-Group-15/backend/wiki/git-work-flow)
+  - [Formatting](https://github.com/ECE651-Group-15/backend/wiki/format_schema.xml)
 - Design and Architecture
    - [Backend Architecture](https://github.com/ECE651-Group-15/backend/wiki/Backend-Architecture)
 - Development
