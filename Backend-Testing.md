@@ -9,7 +9,7 @@
 --->
 
 - Integration Tests:
-  - IT for Listing resources
-  - IT for Customer Profile resources
-  - IT for Customer listing resources
+  - IT for `Listing resources`
+  - IT for `Customer Profile resources`
+  - IT for `Customer listing resources`
   - Also used mock DB for situation when we want to test the behaviour for empty DB, since production DB might never be empty.
