@@ -1,6 +1,6 @@
 - [Home](https://github.com/ECE651-Group-15/backend/wiki)
 - User Story
-
+  - [User Story](https://docs.google.com/document/d/1Zt2ZC5OOUvkOaTe9hAzgtDW-1biMj4nqtd1stf3Ao3c/edit)
 - Meetings
   - [Stand Up Meetings](https://github.com/ECE651-Group-15/backend/wiki/Meeting-Notes)
 - Guidelines
