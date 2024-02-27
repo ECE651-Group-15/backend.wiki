@@ -32,3 +32,7 @@
 ![1708996804351](https://github.com/ECE651-Group-15/backend/assets/90643292/5c56cb24-512e-4d9f-a8dc-054316d529ee)
 
 
+| Method | Path                                                 | Path Parameters     | Body                  | Successful Response     |
+|--------|------------------------------------------------------|---------------------|-----------------------|-------------------------|
+| POST   | `{{baseUrl}}/v1/api/listings/create-listing`         | -                   | `CreateListingObject` | `ListingDetails Object` |
+| POST   | `{{baseUrl}}/v1/api/listings/get-listing/:listingId` | `listingId: String` | -                     | `ListingDetails Object` |
