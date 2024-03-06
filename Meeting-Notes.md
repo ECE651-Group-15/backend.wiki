@@ -119,3 +119,6 @@
 - Agenda: 
 - Notes:
   - 
+### Meeting 13
+#### March 05
+- Agenda: frontend talked about progress with editing profile page, will work on uploading photo
