@@ -119,7 +119,7 @@
 - Agenda: Brief update from BE and FE
 - Notes:
   -FE add login and logout page
-  - 
+***
 ### Meeting 13
 #### March 05
 - Agenda: frontend talked about progress with editing profile page, will work on uploading photo
