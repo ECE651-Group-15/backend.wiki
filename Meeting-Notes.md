@@ -116,8 +116,8 @@
 ***
 ### Meeting 13
 #### Feb 25
-- Agenda: 
-- Notes:
+- Agenda: Brief update from BE and FE
+- Notes:FE add login and logout page
   - 
 ### Meeting 13
 #### March 05
