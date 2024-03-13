@@ -120,6 +120,16 @@
 - Notes:
   -FE add login and logout page
 ***
-### Meeting 13
+### Meeting 14
 #### March 05
 - Agenda: frontend talked about progress with editing profile page, will work on uploading photo
+***
+### Meeting 15
+#### March 10
+- Agenda: Brief update on the current progress.
+- Notes: Added title search and email check functionality in backend. Unit tests and IT are applied to the new function. Decide the tasks and date for next milestone.
+***
+### Meeting 16
+#### March 12
+- Agenda: Brief update on the current progress and make plans for the next sprint
+- Notes: Start the implementation for authentication function. Decide the date for the next sprint.
