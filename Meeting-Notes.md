@@ -133,3 +133,8 @@
 #### March 12
 - Agenda: Brief update on the current progress and make plans for the next sprint
 - Notes: Start the implementation for authentication function. Decide the date for the next sprint.
+***
+### Meeting 17
+#### March 17
+- Agenda: Brief update on the current progress and make plans for the next sprint
+- Notes: add search function and star button in front. add integration test in login and logout function.fixed some bugs in front.Decide the tasks and date for next milestone.
